@@ -28,8 +28,8 @@
             .lazy = true,
         },
         .zsdl = .{
-            .url = "https://github.com/Cold-Bytes-Games/zsdl/archive/0cd6ef5efb7d0c4be0dbe5764ed6cadaf512b5cc.tar.gz",
-            .hash = "zsdl-0.4.0-dev-rFpjE6joXwBkkjebOeUtu48pm4Xq9ke1JEHRw3aO-mxz",
+            .url = "https://github.com/Cold-Bytes-Games/zsdl/archive/a15e01c8473992f17182ef84935885207c29b32e.tar.gz",
+            .hash = "zsdl-0.4.0-dev-rFpjEzXsXwCYJIHOuBQttpdHyfHwMLtiKBgBGsrUR2O0",
             .lazy = true,
         },
         .freetype = .{
